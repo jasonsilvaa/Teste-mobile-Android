@@ -1,0 +1,6 @@
+node_modules/
+.wdio-cache/
+allure-results/
+# Ignora a pasta onde está o app.apk conforme pedido no exercício:
+app/
+*.apk
